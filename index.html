@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>PromptBox by Elena | AI-промты для создания видео и контента</title>
+    <meta name="description" content="Готовые промт-пакеты для создания продающих видео без съёмок. Для маркетплейсов, экспертов и бизнеса. Премиум-пакет со скидкой 25%.">
+    <meta name="keywords" content="AI промты, нейросети видео, промты для маркетплейсов, AI контент, промты Midjourney, промты Runway, генерация видео, нейросети для бизнеса">
+    <meta name="author" content="Elena AI Assistant">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://promptbox-by-elena.ru/">
+    <meta property="og:title" content="PromptBox by Elena | Создавайте видео без съёмок">
+    <meta property="og:description" content="Готовые промт-пакеты для AI-контента. Экономия до 25% на Премиум-пакете.">
+    <meta property="og:image" content="https://promptbox-by-elena.ru/assets/og-image.jpg">
+    <meta property="og:locale" content="ru_RU">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PromptBox by Elena | AI-промты для видео">
+    <meta name="twitter:description" content="Готовые промт-пакеты для AI-контента. Экономия до 25%.">
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔑</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔑</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": "PromptBox by Elena - AI Промт-пакеты",
+            "description": "Готовые промты для создания видео и изображений через нейросети",
+            "brand": { "@type": "Brand", "name": "PromptBox by Elena" },
+            "offers": {
+                "@type": "AggregateOffer",
+                "lowPrice": "4000",
+                "highPrice": "18000",
+                "priceCurrency": "RUB",
+                "offerCount": "6"
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --emerald-deep: #0F766E;
+            --emerald-dark: #064E4B;
+            --gold: #D4AF37;
+            --gold-light: #F4E8C1;
+            --ivory: #FFFBF0;
+            --mint: #6EE7B7;
+            --text-dark: #1F2937;
+            --text-light: #F9FAFB;
+            --gray-light: #F3F4F6;
+            --gray: #9CA3AF;
+            --font-heading: 'Manrope', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            --section-padding: 80px 20px;
+            --container-width: 1200px;
+            --header-height: 72px;
+            --shadow-sm: 0 2px 8px rgba(15, 118, 110, 0.08);
+            --shadow-md: 0 4px 16px rgba(15, 118, 110, 0.12);
+            --shadow-lg: 0 8px 32px rgba(6, 78, 75, 0.15);
+            --radius-sm: 8px;
+            --radius-md: 12px;
+            --radius-lg: 20px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+        body {
+            font-family: var(--font-body); font-size: 16px; line-height: 1.6; color: var(--text-dark);
+            background-color: var(--ivory); overflow-x: hidden;
+        }
+
+        /* ✅ FIX: Scroll margin for all sections to account for fixed header */
+        section[id] {
+            scroll-margin-top: var(--header-height);
+        }
+
+        h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
+        h1 { font-size: clamp(2rem, 5vw, 3.5rem); }
+        h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+        h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); }
+        p { margin-bottom: 1rem; }
+        a { text-decoration: none; color: inherit; transition: var(--transition); }
+        img { max-width: 100%; height: auto; display: block; }
+        .container { width: 100%; max-width: var(--container-width); margin: 0 auto; padding: 0 20px; }
+
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            padding: 12px 24px; font-family: var(--font-heading); font-weight: 600; font-size: 16px;
+            border-radius: var(--radius-sm); border: 2px solid transparent; cursor: pointer;
+            transition: var(--transition); text-align: center; white-space: nowrap;
+        }
+        .btn--primary { background-color: var(--emerald-deep); color: white; }
+        .btn--primary:hover { background-color: var(--emerald-dark); transform: translateY(-2px); box-shadow: var(--shadow-md); }
+        .btn--outline { background-color: transparent; border-color: var(--emerald-deep); color: var(--emerald-deep); }
+        .btn--outline:hover { background-color: var(--emerald-deep); color: white; }
+        .btn--gold { background-color: var(--gold); color: var(--text-dark); }
+        .btn--gold:hover { background-color: #C4A030; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4); }
+        .btn--large { padding: 16px 32px; font-size: 18px; }
+        .btn--small { padding: 8px 16px; font-size: 14px; }
+        .btn--full { width: 100%; }
+        .btn:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+        /* HEADER */
+        .header {
+            position: fixed; top: 0; left: 0; right: 0; height: var(--header-height);
+            background-color: rgba(255, 251, 240, 0.95); backdrop-filter: blur(10px);
+            z-index: 1000; box-shadow: var(--shadow-sm); transition: var(--transition);
+        }
+        .header__container { display: flex; align-items: center; justify-content: space-between; height: 100%; padding: 0 20px; }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo__icon { width: 40px; height: 40px; }
+        .logo__text { font-family: var(--font-heading); font-weight: 700; font-size: 20px; color: var(--emerald-deep); }
+        .logo__by { color: var(--gold); font-weight: 600; }
+        .nav__list { display: flex; gap: 32px; list-style: none; }
+        .nav__link { font-weight: 500; color: var(--text-dark); position: relative; }
+        .nav__link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background-color: var(--gold); transition: width 0.3s; }
+        .nav__link:hover::after, .nav__link.active::after { width: 100%; }
+        .header__actions { display: flex; align-items: center; gap: 16px; }
+        .burger { display: none; flex-direction: column; gap: 4px; background: none; border: none; cursor: pointer; padding: 4px; }
+        .burger span { width: 24px; height: 2px; background-color: var(--emerald-deep); transition: var(--transition); }
+
+        /* HERO */
+        .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding: calc(var(--header-height) + 60px) 0 80px; overflow: hidden; }
+        .hero__bg { position: absolute; inset: 0; z-index: -1; }
+        .hero__gradient { position: absolute; inset: 0; background: linear-gradient(135deg, var(--ivory) 0%, var(--gold-light) 50%, var(--mint) 100%); opacity: 0.3; }
+        .hero__container { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .hero__badge { display: inline-flex; align-items: center; gap: 8px; background-color: var(--gold-light); color: var(--text-dark); padding: 8px 16px; border-radius: 20px; font-size: 14px; font-weight: 600; margin-bottom: 24px; animation: pulseBadge 2s infinite; }
+        @keyframes pulseBadge { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        .hero__title { margin-bottom: 24px; color: var(--emerald-dark); }
+        .text-gradient { background: linear-gradient(135deg, var(--emerald-deep), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .hero__subtitle { font-size: 18px; color: var(--text-dark); margin-bottom: 32px; max-width: 540px; }
+        .hero__actions { display: flex; flex-direction: column; gap: 16px; margin-bottom: 48px; }
+        .hero__stats { display: flex; gap: 40px; }
+        .stat { text-align: left; }
+        .stat__value { font-family: var(--font-heading); font-size: 32px; font-weight: 800; color: var(--gold); display: block; }
+        .stat__label { font-size: 14px; color: var(--gray); }
+        .hero__visual { position: relative; }
+        .hero__demo-card { background: white; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); overflow: hidden; border: 2px solid var(--gold-light); animation: floatCard 6s ease-in-out infinite; }
+        @keyframes floatCard { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        .demo-card__header { display: flex; align-items: center; gap: 8px; padding: 12px 16px; background-color: var(--gray-light); border-bottom: 1px solid var(--gray); }
+        .demo-card__dot { width: 12px; height: 12px; border-radius: 50%; }
+        .demo-card__dot:nth-child(1) { background-color: #FF5F56; }
+        .demo-card__dot:nth-child(2) { background-color: #FFBD2E; }
+        .demo-card__dot:nth-child(3) { background-color: #27C93F; }
+        .demo-card__title { margin-left: auto; font-size: 12px; color: var(--gray); font-family: var(--font-body); }
+        .demo-card__body { padding: 24px; }
+        .demo-card__before-after { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+        .demo-card__before, .demo-card__after { flex: 1; height: 120px; border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; font-size: 14px; text-align: center; padding: 8px; }
+        .demo-card__before { background-color: var(--gray-light); color: var(--gray); border: 2px dashed var(--gray); }
+        .demo-card__after { background: linear-gradient(135deg, var(--emerald-deep), var(--gold)); color: white; font-weight: 600; }
+        .demo-card__arrow { font-size: 24px; color: var(--gold); font-weight: bold; }
+        .demo-card__prompt { background-color: var(--gray-light); padding: 12px; border-radius: var(--radius-sm); font-size: 13px; font-family: monospace; }
+        .prompt__label { font-weight: 600; color: var(--emerald-deep); margin-right: 8px; }
+        .prompt__text { color: var(--gray); font-style: italic; }
+        .hero__spark { position: absolute; font-size: 24px; animation: sparkleAnim 3s infinite; pointer-events: none; }
+        .spark-1 { top: 10%; left: -10%; animation-delay: 0s; }
+        .spark-2 { bottom: 20%; right: -5%; animation-delay: 1s; }
+        .spark-3 { top: 50%; left: -5%; animation-delay: 2s; }
+        @keyframes sparkleAnim { 0%, 100% { opacity: 0; transform: scale(0) rotate(0deg); } 50% { opacity: 1; transform: scale(1) rotate(180deg); } }
+        .hero__scroll { position: absolute; bottom: 32px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--gray); font-size: 14px; animation: bounceScroll 2s infinite; cursor: pointer; }
+        @keyframes bounceScroll { 0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); } 40% { transform: translateX(-50%) translateY(-10px); } 60% { transform: translateX(-50%) translateY(-5px); } }
+
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-title { color: var(--emerald-dark); margin-bottom: 16px; }
+        .section-subtitle { color: var(--gray); font-size: 18px; max-width: 600px; margin: 0 auto; }
+
+        .comparison { padding: var(--section-padding); background-color: white; }
+        .comparison__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; max-width: 1000px; margin: 0 auto; }
+        .comparison__card { background: white; border-radius: var(--radius-lg); padding: 40px; box-shadow: var(--shadow-md); position: relative; border: 2px solid transparent; transition: var(--transition); }
+        .comparison__card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+        .comparison__card--old { border-color: #FEE2E2; }
+        .comparison__card--new { border-color: var(--gold); background: linear-gradient(135deg, white 0%, var(--gold-light) 100%); }
+        .comparison__badge { position: absolute; top: -12px; right: 24px; background-color: var(--gold); color: var(--text-dark); padding: 6px 16px; border-radius: 20px; font-weight: 700; font-size: 12px; text-transform: uppercase; }
+        .comparison__card-header { display: flex; align-items: center; gap: 16px; margin-bottom: 32px; }
+        .comparison__icon { width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; }
+        .comparison__icon--old { background-color: #FEE2E2; }
+        .comparison__icon--new { background-color: var(--gold-light); }
+        .comparison__title { font-size: 24px; margin: 0; color: var(--emerald-dark); }
+        .comparison__list { list-style: none; margin-bottom: 32px; }
+        .comparison__item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; font-size: 16px; }
+        .comparison__cross { color: #EF4444; font-weight: bold; flex-shrink: 0; }
+        .comparison__check { color: var(--emerald-deep); font-weight: bold; flex-shrink: 0; }
+        .comparison__total { display: flex; justify-content: space-between; align-items: center; padding-top: 24px; border-top: 2px solid var(--gray-light); }
+        .comparison__total-label { font-weight: 600; color: var(--text-dark); }
+        .comparison__total-value { font-family: var(--font-heading); font-size: 28px; font-weight: 800; color: var(--text-dark); }
+        .comparison__total-value--highlight { color: var(--emerald-deep); }
+        .comparison__save { margin-top: 16px; text-align: center; font-size: 16px; color: var(--emerald-deep); font-weight: 600; }
+
+        .catalog { padding: var(--section-padding); background-color: var(--ivory); }
+        .catalog__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; margin-top: 48px; }
+        .product-card { background: white; border-radius: var(--radius-lg); padding: 32px; box-shadow: var(--shadow-sm); border: 2px solid transparent; transition: var(--transition); position: relative; display: flex; flex-direction: column; }
+        .product-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+        .product-card__badge { position: absolute; top: 16px; right: 16px; background-color: var(--emerald-deep); color: white; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+        .product-card__icon { font-size: 48px; margin-bottom: 16px; }
+        .product-card__icon--gold { filter: drop-shadow(0 0 8px rgba(212, 175, 55, 0.5)); }
+        .product-card__title { font-size: 22px; color: var(--emerald-dark); margin-bottom: 12px; }
+        .product-card__title--gold { color: var(--gold); }
+        .product-card__desc { color: var(--gray); margin-bottom: 24px; flex-grow: 1; }
+        .product-card__features { list-style: none; margin-bottom: 24px; }
+        .product-card__features li { padding: 8px 0; color: var(--text-dark); font-size: 14px; }
+        .product-card__features--premium li { font-weight: 500; }
+        .product-card__price { margin-bottom: 20px; text-align: center; }
+        .price__value { font-family: var(--font-heading); font-size: 32px; font-weight: 800; color: var(--gold); }
+        .product-card__price--premium { background: linear-gradient(135deg, var(--gold-light), white); padding: 16px; border-radius: var(--radius-md); margin-bottom: 20px; }
+        .price__old { font-size: 20px; color: var(--gray); text-decoration: line-through; margin-bottom: 4px; }
+        .price__new { display: flex; align-items: center; justify-content: center; gap: 8px; }
+        .price__save { font-size: 14px; color: var(--emerald-deep); font-weight: 600; margin-top: 4px; }
+        .product-card--premium { border: 3px solid var(--gold); background: linear-gradient(135deg, white 0%, var(--gold-light) 100%); transform: scale(1.05); }
+        .product-card--premium:hover { transform: scale(1.05) translateY(-8px); }
+        .premium-badge { position: absolute; top: -16px; left: 50%; transform: translateX(-50%); background: linear-gradient(135deg, var(--gold), #F4E8C1); color: var(--text-dark); padding: 8px 24px; border-radius: 20px; font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 8px; box-shadow: 0 4px 12px rgba(212, 175, 55, 0.4); }
+        .premium-timer { display: flex; justify-content: center; gap: 16px; margin-top: 16px; padding: 16px; background-color: rgba(255, 255, 255, 0.8); border-radius: var(--radius-md); }
+        .timer__item { text-align: center; }
+        .timer__value { display: block; font-family: var(--font-heading); font-size: 24px; font-weight: 800; color: var(--emerald-deep); }
+        .timer__label { font-size: 12px; color: var(--gray); }
+
+        .how-it-works { padding: var(--section-padding); background-color: white; }
+        .steps { display: flex; align-items: center; justify-content: space-between; max-width: 900px; margin: 0 auto 60px; gap: 20px; }
+        .step { flex: 1; text-align: center; position: relative; }
+        .step__number { width: 48px; height: 48px; background: linear-gradient(135deg, var(--emerald-deep), var(--gold)); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-weight: 800; font-size: 20px; margin: 0 auto 16px; }
+        .step__icon { font-size: 48px; margin-bottom: 16px; }
+        .step__title { font-size: 20px; color: var(--emerald-dark); margin-bottom: 8px; }
+        .step__desc { color: var(--gray); font-size: 14px; }
+        .step__connector { color: var(--gold); flex-shrink: 0; }
+
+        .cases { padding: var(--section-padding); background-color: var(--ivory); }
+        .cases__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; margin-top: 48px; }
+        .case-card { background: white; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition); }
+        .case-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+        .case-card__badge { display: inline-block; background-color: var(--emerald-deep); color: white; padding: 6px 16px; font-size: 12px; font-weight: 600; margin: 16px 16px 0; border-radius: 12px; }
+        .case-card__image { height: 200px; background: linear-gradient(135deg, var(--emerald-dark), var(--mint)); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+        .case-card__image img { width: 100%; height: 100%; object-fit: cover; }
+        .case-placeholder { color: white; font-size: 18px; font-weight: 600; text-align: center; padding: 20px; }
+        .case-card__content { padding: 24px; }
+        .case-card__title { font-size: 20px; color: var(--emerald-dark); margin-bottom: 16px; }
+        .case-card__metrics { display: flex; gap: 24px; margin-bottom: 16px; }
+        .metric { text-align: center; }
+        .metric__value { display: block; font-family: var(--font-heading); font-size: 28px; font-weight: 800; color: var(--gold); }
+        .metric__label { font-size: 12px; color: var(--gray); }
+        .case-card__text { color: var(--text-dark); font-style: italic; margin-bottom: 16px; line-height: 1.6; }
+        .case-card__author { color: var(--gray); font-size: 14px; font-weight: 600; }
+
+        .about { padding: var(--section-padding); background-color: white; }
+        .about__grid { display: grid; grid-template-columns: 1fr 1.5fr; gap: 60px; align-items: center; }
+        .about__image { position: relative; }
+        .about__photo-placeholder { aspect-ratio: 3/4; border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; overflow: hidden; box-shadow: var(--shadow-lg); background: linear-gradient(135deg, var(--emerald-dark), var(--gold)); }
+        .about__photo-placeholder img { width: 100%; height: 100%; object-fit: cover; }
+        .photo-placeholder__inner { text-align: center; color: white; }
+        .photo-placeholder__emoji { font-size: 120px; display: block; margin-bottom: 16px; }
+        .photo-placeholder__text { font-size: 18px; font-weight: 600; }
+        .about__experience-badge { position: absolute; bottom: -20px; right: -20px; background-color: var(--gold); color: var(--text-dark); padding: 20px; border-radius: var(--radius-lg); text-align: center; box-shadow: var(--shadow-md); }
+        .exp-badge__years { display: block; font-family: var(--font-heading); font-size: 32px; font-weight: 800; }
+        .exp-badge__text { font-size: 14px; font-weight: 600; }
+        .about__content .section-title { margin-bottom: 24px; }
+        .about__intro { font-size: 20px; color: var(--text-dark); margin-bottom: 20px; }
+        .about__text { color: var(--gray); margin-bottom: 16px; line-height: 1.8; }
+        .about__values { margin: 32px 0; }
+        .value-item { display: flex; gap: 16px; margin-bottom: 24px; }
+        .value-item__icon { font-size: 32px; flex-shrink: 0; }
+        .value-item strong { display: block; color: var(--emerald-dark); margin-bottom: 4px; }
+        .value-item p { color: var(--gray); margin: 0; font-size: 14px; }
+        .about__cta { display: flex; gap: 16px; flex-wrap: wrap; }
+
+        .prompt-examples { padding: var(--section-padding); background-color: var(--ivory); }
+        .prompt-examples__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 48px; }
+        .prompt-example-card { background: white; border-radius: var(--radius-lg); padding: 24px; box-shadow: var(--shadow-sm); border: 2px solid var(--gold-light); transition: var(--transition); }
+        .prompt-example-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+        .prompt-example-card__category { display: inline-block; background-color: var(--emerald-deep); color: white; padding: 4px 12px; border-radius: 12px; font-size: 12px; font-weight: 600; margin-bottom: 16px; }
+        .prompt-example-card__preview { width: 100%; height: 200px; border-radius: var(--radius-md); background: var(--gray-light); margin-bottom: 16px; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+        .prompt-example-card__title { font-size: 18px; color: var(--emerald-dark); margin-bottom: 8px; }
+        .prompt-example-card__desc { font-size: 14px; color: var(--gray); }
+        .prompt-example-card__prompt-text { background: #1e1e1e; color: #d4d4d4; padding: 12px; border-radius: var(--radius-sm); font-family: 'Courier New', monospace; font-size: 13px; margin-top: 12px; line-height: 1.5; word-break: break-word; }
+
+        .faq { padding: var(--section-padding); background-color: white; }
+        .faq__list { max-width: 800px; margin: 0 auto; }
+        .faq-item { background: white; border-radius: var(--radius-md); margin-bottom: 16px; overflow: hidden; box-shadow: var(--shadow-sm); border: 2px solid transparent; transition: var(--transition); }
+        .faq-item:hover { border-color: var(--gold-light); }
+        .faq-item__header { width: 100%; padding: 24px; background: none; border: none; display: flex; justify-content: space-between; align-items: center; cursor: pointer; text-align: left; font-family: var(--font-heading); font-size: 18px; font-weight: 600; color: var(--emerald-dark); }
+        .faq-item__icon { font-size: 24px; color: var(--gold); transition: var(--transition); }
+        .faq-item[aria-expanded="true"] .faq-item__icon { transform: rotate(45deg); }
+        .faq-item__content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+        .faq-item__content p { padding: 0 24px 24px; color: var(--gray); line-height: 1.8; margin: 0; }
+        .faq-item[aria-expanded="true"] .faq-item__content { max-height: 500px; }
+
+        /* FINAL CTA - FORM */
+        .final-cta { padding: var(--section-padding); background: linear-gradient(135deg, var(--emerald-dark), var(--emerald-deep)); position: relative; overflow: hidden; }
+        .final-cta::before { content: ''; position: absolute; inset: 0; opacity: 0.1; }
+        .final-cta__box { display: grid; grid-template-columns: 1.5fr 1fr; gap: 60px; align-items: center; position: relative; z-index: 1; }
+        .final-cta__content { color: white; }
+        .final-cta__title { font-size: 36px; margin-bottom: 20px; color: white; }
+        .final-cta__text { font-size: 18px; margin-bottom: 32px; opacity: 0.9; }
+        .final-cta__form { background: white; padding: 32px; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); }
+        .form__group { margin-bottom: 20px; text-align: left; }
+        .form__label { display: block; font-weight: 600; color: var(--text-dark); margin-bottom: 8px; font-size: 14px; }
+        .form__input, .form__select { width: 100%; padding: 14px 16px; border: 2px solid var(--gray-light); border-radius: var(--radius-sm); font-family: var(--font-body); font-size: 16px; transition: var(--transition); background: white; }
+        .form__input:focus, .form__select:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1); }
+        .form__note { text-align: center; font-size: 12px; color: var(--gray); margin-top: 16px; }
+        .final-cta__visual { display: flex; justify-content: center; align-items: center; }
+        .cta-visual__card { background: white; padding: 32px; border-radius: var(--radius-lg); display: flex; align-items: center; gap: 16px; box-shadow: var(--shadow-lg); animation: floatCard 6s ease-in-out infinite; }
+        .cta-visual__icon { font-size: 48px; }
+        .cta-visual__text { display: flex; flex-direction: column; }
+        .cta-visual__text strong { color: var(--emerald-dark); font-size: 18px; margin-bottom: 4px; }
+        .cta-visual__text span { color: var(--gray); font-size: 14px; }
+
+        .footer { background-color: var(--emerald-dark); color: white; padding: 60px 0 32px; }
+        .footer__grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 48px; margin-bottom: 48px; }
+        .footer__brand .logo__text { color: white; }
+        .footer__desc { margin: 16px 0; opacity: 0.8; line-height: 1.6; }
+        .footer__socials { display: flex; gap: 12px; }
+        .social-link { width: 40px; height: 40px; background-color: rgba(255, 255, 255, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; transition: var(--transition); }
+        .social-link:hover { background-color: var(--gold); color: var(--text-dark); transform: translateY(-3px); }
+        .footer__title { font-size: 16px; margin-bottom: 20px; color: var(--gold); }
+        .footer__links { list-style: none; }
+        .footer__links li { margin-bottom: 12px; }
+        .footer__links a { opacity: 0.8; transition: var(--transition); }
+        .footer__links a:hover { opacity: 1; color: var(--gold); }
+        .footer__contact-item { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; opacity: 0.8; }
+        .footer__contact-item a { transition: var(--transition); }
+        .footer__contact-item a:hover { color: var(--gold); }
+        .footer__bottom { padding-top: 32px; border-top: 1px solid rgba(255, 255, 255, 0.1); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+        .footer__bottom p { opacity: 0.6; font-size: 14px; margin: 0; }
+        .footer__legal { display: flex; gap: 24px; }
+        .footer__legal a { opacity: 0.6; font-size: 14px; transition: var(--transition); cursor: pointer; }
+        .footer__legal a:hover { opacity: 1; color: var(--gold); }
+
+        /* MODALS */
+        .modal { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 20px; opacity: 0; visibility: hidden; transition: var(--transition); }
+        .modal[aria-hidden="false"] { opacity: 1; visibility: visible; }
+        .modal__overlay { position: absolute; inset: 0; background-color: rgba(0, 0, 0, 0.7); backdrop-filter: blur(4px); }
+        .modal__content { background: white; border-radius: var(--radius-lg); padding: 40px; max-width: 600px; width: 100%; max-height: 90vh; overflow-y: auto; position: relative; z-index: 1; transform: scale(0.9); transition: var(--transition); }
+        .modal[aria-hidden="false"] .modal__content { transform: scale(1); }
+        .modal__content--large { max-width: 800px; }
+        .modal__content--success { text-align: center; padding: 60px 40px; max-width: 500px; }
+        .modal__close { position: absolute; top: 16px; right: 16px; width: 36px; height: 36px; border: none; background: var(--gray-light); border-radius: 50%; font-size: 24px; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); z-index: 10; }
+        .modal__close:hover { background: var(--gray); color: white; }
+        .success-icon { width: 80px; height: 80px; background: linear-gradient(135deg, var(--emerald-deep), var(--gold)); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 48px; margin: 0 auto 24px; }
+        .success-title { font-size: 28px; color: var(--emerald-dark); margin-bottom: 16px; }
+        .success-text { color: var(--gray); margin-bottom: 16px; line-height: 1.6; }
+        .success-subscribe { background: var(--gold-light); padding: 20px; border-radius: var(--radius-md); margin: 24px 0; text-align: center; }
+        .success-subscribe p { margin: 0 0 12px; font-weight: 600; color: var(--emerald-dark); }
+
+        /* CHAT PAGE - BUTTONS ONLY */
+        .chat-page { display: none; position: fixed; inset: 0; z-index: 10000; background: #f0f2f5; flex-direction: column; }
+        .chat-page.active { display: flex; }
+        .chat-page__header { background: linear-gradient(135deg, var(--emerald-deep), var(--emerald-dark)); color: white; padding: 16px 20px; display: flex; align-items: center; gap: 16px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+        .chat-page__back { background: none; border: none; color: white; font-size: 24px; cursor: pointer; padding: 8px; border-radius: 50%; transition: var(--transition); display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; }
+        .chat-page__back:hover { background: rgba(255, 255, 255, 0.2); }
+        .chat-page__avatar { width: 44px; height: 44px; border-radius: 50%; background: var(--gold); display: flex; align-items: center; justify-content: center; font-size: 24px; overflow: hidden; }
+        .chat-page__avatar img { width: 100%; height: 100%; object-fit: cover; }
+        .chat-page__info { flex: 1; }
+        .chat-page__name { font-weight: 700; font-size: 16px; }
+        .chat-page__status { font-size: 12px; opacity: 0.8; }
+        .chat-page__messages { flex: 1; overflow-y: auto; padding: 20px; display: flex; flex-direction: column; gap: 12px; }
+        .chat-message { max-width: 85%; padding: 14px 18px; border-radius: 20px; font-size: 15px; line-height: 1.5; animation: msgIn 0.3s ease; word-break: break-word; }
+        @keyframes msgIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .chat-message--bot { align-self: flex-start; background: white; border-bottom-left-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chat-message--user { align-self: flex-end; background: var(--emerald-deep); color: white; border-bottom-right-radius: 4px; }
+        .chat-message--system { align-self: center; background: rgba(0,0,0,0.04); color: #666; font-size: 12px; padding: 6px 14px; border-radius: 14px; max-width: 90%; text-align: center; }
+        .chat-message__time { font-size: 11px; opacity: 0.5; margin-top: 4px; display: block; text-align: right; }
+        .chat-page__buttons { padding: 12px 20px 16px; background: white; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; border-top: 1px solid var(--gray-light); }
+        .chat-btn { padding: 12px 20px; background: var(--ivory); border: 2px solid var(--gold-light); border-radius: 24px; cursor: pointer; font-size: 14px; font-weight: 600; transition: var(--transition); color: var(--emerald-dark); white-space: nowrap; font-family: var(--font-body); }
+        .chat-btn:hover { background: var(--gold-light); border-color: var(--gold); transform: translateY(-1px); }
+        .chat-btn:active { transform: scale(0.97); }
+        .chat-typing { align-self: flex-start; display: flex; gap: 4px; padding: 14px 18px; background: white; border-radius: 20px; border-bottom-left-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chat-typing span { width: 8px; height: 8px; background: var(--gray); border-radius: 50%; animation: typingDot 1.4s infinite; }
+        .chat-typing span:nth-child(2) { animation-delay: 0.2s; }
+        .chat-typing span:nth-child(3) { animation-delay: 0.4s; }
+        @keyframes typingDot { 0%, 60%, 100% { transform: translateY(0); opacity: 0.4; } 30% { transform: translateY(-8px); opacity: 1; } }
+
+        .site-alert { position: fixed; top: 100px; right: 20px; padding: 16px 24px; border-radius: var(--radius-sm); box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 10001; animation: slideInAlert 0.3s ease; max-width: 360px; font-weight: 500; }
+        .site-alert--error { background: #FEE2E2; color: #991B1B; }
+        .site-alert--success { background: #D1FAE5; color: #065F46; }
+        @keyframes slideInAlert { from { opacity: 0; transform: translateX(100px); } to { opacity: 1; transform: translateX(0); } }
+
+        .legal-content h2 { color: var(--emerald-dark); font-size: 24px; margin: 32px 0 16px; }
+        .legal-content h3 { color: var(--emerald-deep); font-size: 18px; margin: 24px 0 12px; }
+        .legal-content p { color: var(--text-dark); margin-bottom: 12px; line-height: 1.8; }
+        .legal-content ul { margin: 12px 0 16px 24px; }
+        .legal-content li { color: var(--text-dark); margin-bottom: 8px; line-height: 1.6; }
+        .legal-content strong { color: var(--emerald-dark); }
+        .legal-header { text-align: center; margin-bottom: 32px; padding-bottom: 24px; border-bottom: 2px solid var(--gold-light); }
+        .legal-header h2 { color: var(--emerald-dark); margin-bottom: 8px; }
+        .legal-header p { color: var(--gray); margin: 0; }
+
+        @media (max-width: 1024px) {
+            .hero__container { grid-template-columns: 1fr; text-align: center; }
+            .hero__subtitle { margin-left: auto; margin-right: auto; }
+            .hero__actions { align-items: center; }
+            .hero__stats { justify-content: center; }
+            .hero__visual { order: -1; }
+            .about__grid { grid-template-columns: 1fr; }
+            .about__image { max-width: 400px; margin: 0 auto; }
+            .final-cta__box { grid-template-columns: 1fr; }
+            .footer__grid { grid-template-columns: 1fr 1fr; }
+            .steps { flex-direction: column; }
+            .step__connector { transform: rotate(90deg); }
+            .comparison__grid { grid-template-columns: 1fr; }
+            .chat-message { max-width: 90%; }
+        }
+        @media (max-width: 768px) {
+            :root { --section-padding: 60px 20px; }
+            .nav { position: fixed; top: var(--header-height); left: 0; right: 0; background: white; padding: 24px; box-shadow: var(--shadow-lg); transform: translateY(-150%); transition: var(--transition); z-index: 999; }
+            .nav.active { transform: translateY(0); }
+            .nav__list { flex-direction: column; gap: 16px; }
+            .burger { display: flex; }
+            .header__actions .btn { display: none; }
+            .hero { padding: calc(var(--header-height) + 40px) 0 60px; }
+            .hero__stats { flex-direction: column; gap: 20px; }
+            .stat { text-align: center; }
+            .catalog__grid { grid-template-columns: 1fr; }
+            .product-card--premium { transform: scale(1); }
+            .product-card--premium:hover { transform: scale(1) translateY(-8px); }
+            .cases__grid { grid-template-columns: 1fr; }
+            .prompt-examples__grid { grid-template-columns: 1fr; }
+            .comparison__card { padding: 24px; }
+            .footer__grid { grid-template-columns: 1fr; gap: 32px; }
+            .footer__bottom { flex-direction: column; text-align: center; }
+            .modal__content { padding: 24px; }
+            .premium-timer { flex-wrap: wrap; }
+            .chat-btn { font-size: 13px; padding: 10px 16px; }
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 28px; } h2 { font-size: 24px; }
+            .btn--large { padding: 14px 24px; font-size: 16px; }
+            .hero__actions { width: 100%; }
+            .demo-card__before-after { flex-direction: column; }
+            .demo-card__arrow { transform: rotate(90deg); }
+            .case-card__metrics { flex-direction: column; gap: 16px; }
+            .about__experience-badge { right: 20px; bottom: -10px; }
+            .final-cta__title { font-size: 28px; }
+            .chat-page__buttons { padding: 10px 12px 14px; }
+        }
+
+        .text-gradient { background: linear-gradient(135deg, var(--emerald-deep), var(--gold)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0; }
+        button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+        @media print { .header, .hero__scroll, .final-cta, .footer, .modal, .chat-page { display: none !important; } body { background: white; color: black; } }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container header__container">
+            <a href="#hero" class="logo">
+                <svg class="logo__icon" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M20 5L25 10V15C25 20 22 25 20 27C18 25 15 20 15 15V10L20 5Z" fill="#D4AF37"/>
+                    <path d="M12 18C12 18 14 22 20 22C26 22 28 18 28 18" stroke="#0F766E" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="20" cy="12" r="3" fill="#0F766E"/>
+                </svg>
+                <span class="logo__text">PromptBox <span class="logo__by">by Elena</span></span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#catalog" class="nav__link">Каталог</a></li>
+                    <li class="nav__item"><a href="#how-it-works" class="nav__link">Как работает</a></li>
+                    <li class="nav__item"><a href="#cases" class="nav__link">Кейсы</a></li>
+                    <li class="nav__item"><a href="#prompt-examples" class="nav__link">Примеры промтов</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">Об авторе</a></li>
+                    <li class="nav__item"><a href="#faq" class="nav__link">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="btn btn--outline btn--small" onclick="openChatPage()">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                    Получить 3 промта
+                </button>
+                <button class="burger" id="burger" aria-label="Открыть меню">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero__bg"><div class="hero__gradient"></div></div>
+        <div class="container hero__container">
+            <div class="hero__content">
+                <div class="hero__badge"><span>✨</span><span>Новое: Премиум-пакет со скидкой 25%</span></div>
+                <h1 class="hero__title">Создавайте видео, которые <span class="text-gradient">продадут</span>.<br>Без съёмок. Без подрядчиков.</h1>
+                <p class="hero__subtitle">Готовые промт-пакеты от Елены — чтобы вы делали контент сами, быстро и профессионально. Экономьте до 50 000₽ на съёмках.</p>
+                <div class="hero__actions">
+                    <a href="#catalog" class="btn btn--primary btn--large">📦 Выбрать пакет промтов<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                    <button class="btn btn--outline btn--large" onclick="openChatPage()">🎁 Получить 3 бесплатных промта</button>
+                </div>
+                <div class="hero__stats">
+                    <div class="stat"><div class="stat__value">500+</div><div class="stat__label">проданных пакетов</div></div>
+                    <div class="stat"><div class="stat__value">31%</div><div class="stat__label">средний рост CTR</div></div>
+                    <div class="stat"><div class="stat__value">15 мин</div><div class="stat__label">на создание видео</div></div>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__demo-card">
+                    <div class="demo-card__header">
+                        <div class="demo-card__dot"></div><div class="demo-card__dot"></div><div class="demo-card__dot"></div>
+                        <span class="demo-card__title">AI Video Generator</span>
+                    </div>
+                    <div class="demo-card__body">
+                        <div class="demo-card__before-after">
+                            <div class="demo-card__before">📸 Фото товара</div>
+                            <div class="demo-card__arrow">→</div>
+                            <div class="demo-card__after">🎬 AI Видео</div>
+                        </div>
+                        <div class="demo-card__prompt"><span class="prompt__label">Prompt:</span><span class="prompt__text">"Create dynamic product showcase..."</span></div>
+                    </div>
+                </div>
+                <div class="hero__spark spark-1">✨</div>
+                <div class="hero__spark spark-2">✨</div>
+                <div class="hero__spark spark-3">✨</div>
+            </div>
+        </div>
+        <div class="hero__scroll" onclick="document.getElementById('comparison').scrollIntoView({behavior:'smooth'})">
+            <span>Листайте вниз</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
+        </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section class="comparison" id="comparison">
+        <div class="container">
+            <div class="section-header"><h2 class="section-title">Почему промты — это выгоднее</h2><p class="section-subtitle">Сравните два подхода к созданию контента</p></div>
+            <div class="comparison__grid">
+                <div class="comparison__card comparison__card--old">
+                    <div class="comparison__card-header"><div class="comparison__icon comparison__icon--old">❌</div><h3 class="comparison__title">Старый путь</h3></div>
+                    <ul class="comparison__list">
+                        <li class="comparison__item"><span class="comparison__cross"></span> Аренда студии: от 15 000₽</li>
+                        <li class="comparison__item"><span class="comparison__cross"></span> Оператор + монтажёр: 20 000₽</li>
+                        <li class="comparison__item"><span class="comparison__cross"></span> 3-7 дней на производство</li>
+                        <li class="comparison__item"><span class="comparison__cross"></span> Бесконечные правки</li>
+                        <li class="comparison__item"><span class="comparison__cross"></span> Зависимость от подрядчиков</li>
+                    </ul>
+                    <div class="comparison__total"><span class="comparison__total-label">Итого:</span><span class="comparison__total-value">от 35 000₽</span></div>
+                </div>
+                <div class="comparison__card comparison__card--new">
+                    <div class="comparison__badge">ВЫГОДНО</div>
+                    <div class="comparison__card-header"><div class="comparison__icon comparison__icon--new">✅</div><h3 class="comparison__title">PromptBox</h3></div>
+                    <ul class="comparison__list">
+                        <li class="comparison__item"><span class="comparison__check"></span> Один пакет промтов: 4 000₽</li>
+                        <li class="comparison__item"><span class="comparison__check"></span> Работаете сами или с командой</li>
+                        <li class="comparison__item"><span class="comparison__check"></span> 15-30 минут на видео</li>
+                        <li class="comparison__item"><span class="comparison__check"></span> Полный контроль качества</li>
+                        <li class="comparison__item"><span class="comparison__check"></span> Неограниченное использование</li>
+                    </ul>
+                    <div class="comparison__total"><span class="comparison__total-label">Итого:</span><span class="comparison__total-value comparison__total-value--highlight">от 4 000₽</span></div>
+                    <div class="comparison__save">Экономия до <strong>31 000₽</strong></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section class="catalog" id="catalog">
+        <div class="container">
+            <div class="section-header"><h2 class="section-title">Выберите ваш пакет</h2><p class="section-subtitle">Готовые промты для разных задач. Оставьте заявку — Елена свяжется с вами.</p></div>
+            <div class="catalog__grid">
+                <div class="product-card">
+                    <div class="product-card__badge">ПОПУЛЯРНЫЙ</div>
+                    <div class="product-card__icon"></div>
+                    <h3 class="product-card__title">GPT-промты</h3>
+                    <p class="product-card__desc">50 промтов для структурированных ответов, сценариев и текстов</p>
+                    <ul class="product-card__features"><li> Промты для ChatGPT/Claude</li><li> Сценарии для видео</li><li> Продающие тексты</li><li> Ответы клиентам</li><li> Видео-инструкция</li></ul>
+                    <div class="product-card__price"><span class="price__value">4 000₽</span></div>
+                    <button class="btn btn--primary btn--full" onclick="openChatPage()">Оставить заявку</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__icon"></div>
+                    <h3 class="product-card__title">Генерация изображений</h3>
+                    <p class="product-card__desc">Промты для Midjourney, DALL-E, Stable Diffusion</p>
+                    <ul class="product-card__features"><li> Продуктовые фото</li><li> Аватарки и баннеры</li><li> Иллюстрации</li><li> Фоны для контента</li><li> PDF-гайд</li></ul>
+                    <div class="product-card__price"><span class="price__value">4 000₽</span></div>
+                    <button class="btn btn--primary btn--full" onclick="openChatPage()">Оставить заявку</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__icon"></div>
+                    <h3 class="product-card__title">Нейро-фотосессии</h3>
+                    <p class="product-card__desc">Профессиональные портреты без фотографа и студии</p>
+                    <ul class="product-card__features"><li> Деловые портреты</li><li> Контент для соцсетей</li><li> Разные стили и локации</li><li> Референсы поз</li><li> Видео-разбор</li></ul>
+                    <div class="product-card__price"><span class="price__value">4 000₽</span></div>
+                    <button class="btn btn--primary btn--full" onclick="openChatPage()">Оставить заявку</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__icon"></div>
+                    <h3 class="product-card__title">Нейро-видео с 0</h3>
+                    <p class="product-card__desc">Промты для Runway, Pika, Luma — создавайте видео с нуля</p>
+                    <ul class="product-card__features"><li> Рекламные ролики</li><li> Сторис и Reels</li><li> Обзоры товаров</li><li> Анимация текста</li><li> Чек-лист по нейросетям</li></ul>
+                    <div class="product-card__price"><span class="price__value">4 000₽</span></div>
+                    <button class="btn btn--primary btn--full" onclick="openChatPage()">Оставить заявку</button>
+                </div>
+                <div class="product-card">
+                    <div class="product-card__icon"></div>
+                    <h3 class="product-card__title">Видео из фото</h3>
+                    <p class="product-card__desc">«Оживление» товарных фото и статичных изображений</p>
+                    <ul class="product-card__features"><li> Анимация товаров</li><li> Эффекты движения</li><li> Камерные движения</li><li> Для маркетплейсов</li><li> Примеры работ</li></ul>
+                    <div class="product-card__price"><span class="price__value">4 000₽</span></div>
+                    <button class="btn btn--primary btn--full" onclick="openChatPage()">Оставить заявку</button>
+                </div>
+                <div class="product-card product-card--premium">
+                    <div class="premium-badge"><span>⭐</span><span>ПРЕМИУМ</span></div>
+                    <div class="product-card__icon product-card__icon--gold"></div>
+                    <h3 class="product-card__title product-card__title--gold">Все 5 пакетов + бонусы</h3>
+                    <p class="product-card__desc">Максимальная выгода для тех, кто хочет всё и сразу</p>
+                    <ul class="product-card__features product-card__features--premium">
+                        <li> Все 5 пакетов промтов (250+ промтов)</li><li> Подборка бесплатных нейросетей</li><li> Видео-инструкции к каждому пакету</li><li> Закрытый чат с поддержкой (7 дней)</li><li> Обновления промтов в течение месяца</li><li> Чек-лист «AI-контент за 1 день»</li>
+                    </ul>
+                    <div class="product-card__price product-card__price--premium">
+                        <div class="price__old">24 000₽</div>
+                        <div class="price__new"><span class="price__value">18 000₽</span></div>
+                        <div class="price__save">Экономия 6 000₽</div>
+                    </div>
+                    <button class="btn btn--gold btn--full btn--large" onclick="openChatPage()"> Взять Премиум со скидкой</button>
+                    <div class="premium-timer" id="premiumTimer">
+                        <div class="timer__item"><span class="timer__value" id="hours">48</span><span class="timer__label">часов</span></div>
+                        <div class="timer__item"><span class="timer__value" id="minutes">00</span><span class="timer__label">минут</span></div>
+                        <div class="timer__item"><span class="timer__value" id="seconds">00</span><span class="timer__label">секунд</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header"><h2 class="section-title">Как это работает</h2><p class="section-subtitle">3 простых шага до готового контента</p></div>
+            <div class="steps">
+                <div class="step"><div class="step__number">1</div><div class="step__icon"></div><h3 class="step__title">Оставляете заявку</h3><p class="step__desc">Заполните форму или напишите Елене в Telegram.</p></div>
+                <div class="step__connector"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+                <div class="step"><div class="step__number">2</div><div class="step__icon"></div><h3 class="step__title">Получаете доступ</h3><p class="step__desc">После оплаты вы получаете все материалы мгновенно.</p></div>
+                <div class="step__connector"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></div>
+                <div class="step"><div class="step__number">3</div><div class="step__icon"></div><h3 class="step__title">Создаёте контент</h3><p class="step__desc">Копируете промт → вставляете в нейросеть → получаете результат.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CASES -->
+    <section class="cases" id="cases">
+        <div class="container">
+            <div class="section-header"><h2 class="section-title">Результаты клиентов</h2><p class="section-subtitle">Реальные кейсы с цифрами</p></div>
+            <div class="cases__grid">
+                <div class="case-card"><div class="case-card__badge">МАРКЕТПЛЕЙСЫ</div><div class="case-card__image"><div class="case-placeholder">Товар на Wildberries</div></div><div class="case-card__content"><h3 class="case-card__title">Магазин электроники</h3><div class="case-card__metrics"><div class="metric"><span class="metric__value">+31%</span><span class="metric__label">CTR карточки</span></div><div class="metric"><span class="metric__value">+18%</span><span class="metric__label">Конверсия</span></div></div><p class="case-card__text">«Сделали 20 видео для карточек за один вечер. Товары начали выделяться.»</p><div class="case-card__author">— Анна, селлер Wildberries</div></div></div>
+                <div class="case-card"><div class="case-card__badge">ЭКСПЕРТЫ</div><div class="case-card__image"><div class="case-placeholder">Экспертный блог</div></div><div class="case-card__content"><h3 class="case-card__title">Бизнес-коуч</h3><div class="case-card__metrics"><div class="metric"><span class="metric__value">12</span><span class="metric__label">видео за день</span></div><div class="metric"><span class="metric__value">0₽</span><span class="metric__label">на съёмки</span></div></div><p class="case-card__text">«Раньше тратила неделю на съёмки. Теперь делаю контент без камеры.»</p><div class="case-card__author">— Марина, бизнес-коуч</div></div></div>
+                <div class="case-card"><div class="case-card__badge">SMM</div><div class="case-card__image"><div class="case-placeholder">SMM-агентство</div></div><div class="case-card__content"><h3 class="case-card__title">Агентство контента</h3><div class="case-card__metrics"><div class="metric"><span class="metric__value">35 000₽</span><span class="metric__label">экономии</span></div><div class="metric"><span class="metric__value">x3</span><span class="metric__label">скорость</span></div></div><p class="case-card__text">«Закрыли потребность в видео для 5 клиентов.»</p><div class="case-card__author">— Дмитрий, SMM-специалист</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMPT EXAMPLES -->
+    <section class="prompt-examples" id="prompt-examples">
+        <div class="container">
+            <div class="section-header"><h2 class="section-title">Примеры результатов промтов</h2><p class="section-subtitle">Реальные генерации с промтами из пакетов PromptBox</p></div>
+            <div class="prompt-examples__grid" id="promptExamplesGrid"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about__grid">
+                <div class="about__image">
+                    <div class="about__photo-placeholder">
+                        <img src="Elena.avatar.jpg" alt="Елена — создатель PromptBox" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'photo-placeholder__inner\'><span class=\'photo-placeholder__emoji\'>👩‍</span><span class=\'photo-placeholder__text\'>Фото Елены</span></div>';">
+                    </div>
+                    <div class="about__experience-badge"><span class="exp-badge__years">2+</span><span class="exp-badge__text">года в AI</span></div>
+                </div>
+                <div class="about__content">
+                    <h2 class="section-title">Обо мне</h2>
+                    <p class="about__intro">Привет! Меня зовут <strong>Елена</strong>, и я не гуру, а практик.</p>
+                    <p class="about__text">Прошла путь от «как это работает?» до системы промтов, которая даёт реальный результат. Тестирую нейросети каждый день.</p>
+                    <p class="about__text">Теперь делюсь этим с вами — без воды, только рабочие инструменты.</p>
+                    <div class="about__values">
+                        <div class="value-item"><span class="value-item__icon"></span><div><strong>Прозрачность</strong><p>Только честные отзывы и реальные результаты</p></div></div>
+                        <div class="value-item"><span class="value-item__icon"></span><div><strong>Скорость</strong><p>Контент за минуты, не за дни</p></div></div>
+                        <div class="value-item"><span class="value-item__icon">🤝</span><div><strong>Поддержка</strong><p>Отвечаю на вопросы, помогаю разобраться</p></div></div>
+                    </div>
+                    <div class="about__cta">
+                        <a href="https://t.me/AI_Video_Elenas" class="btn btn--primary" target="_blank" rel="noopener">Написать в Telegram</a>
+                        <button class="btn btn--outline" onclick="openChatPage()">Смотреть пакеты</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header"><h2 class="section-title">Частые вопросы</h2><p class="section-subtitle">Если не нашли ответ — напишите в Telegram</p></div>
+            <div class="faq__list">
+                <div class="faq-item"><button class="faq-item__header" aria-expanded="false"><span>А если промты не сработают?</span><span class="faq-item__icon">+</span></button><div class="faq-item__content"><p>Промты не могут не сработать. Это не технический товар. Промты продуманы до мелочей и именно за счёт этого выдают желанные результаты.</p></div></div>
+                <div class="faq-item"><button class="faq-item__header" aria-expanded="false"><span>Нужны ли технические навыки?</span><span class="faq-item__icon">+</span></button><div class="faq-item__content"><p>Нет. Если умеете копировать и вставлять текст — вы справитесь.</p></div></div>
+                <div class="faq-item"><button class="faq-item__header" aria-expanded="false"><span>Это легально?</span><span class="faq-item__icon">+</span></button><div class="faq-item__content"><p>Да. Вы покупаете авторские промты для личного и коммерческого использования.</p></div></div>
+                <div class="faq-item"><button class="faq-item__header" aria-expanded="false"><span>Как происходит оплата?</span><span class="faq-item__icon">+</span></button><div class="faq-item__content"><p>Покупка доступна через личную встречу с Еленой в Telegram.</p></div></div>
+                <div class="faq-item"><button class="faq-item__header" aria-expanded="false"><span>Можно ли вернуть деньги?</span><span class="faq-item__icon">+</span></button><div class="faq-item__content"><p>Для цифровых товаров возврат не предусмотрен.</p></div></div>
+                <div class="faq-item"><button class="faq-item__header" aria-expanded="false"><span>Как быстро получу доступ?</span><span class="faq-item__icon">+</span></button><div class="faq-item__content"><p>Сразу после оплаты.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA - APPLICATION FORM -->
+    <section class="final-cta" id="contact">
+        <div class="container">
+            <div class="final-cta__box">
+                <div class="final-cta__content">
+                    <h2 class="final-cta__title">Готовы создавать контент, который продаёт?</h2>
+                    <p class="final-cta__text">Присоединяйтесь к 500+ предпринимателям, которые уже экономят время и деньги с промтами от PromptBox.</p>
+                </div>
+                <div class="final-cta__form">
+                    <form id="applicationForm">
+                        <div class="form__group">
+                            <label class="form__label" for="formName">Ваше имя *</label>
+                            <input type="text" class="form__input" id="formName" placeholder="Введите ваше имя" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label" for="formTelegram">Ваш никнейм в Telegram *</label>
+                            <input type="text" class="form__input" id="formTelegram" placeholder="@username" required>
+                        </div>
+                        <div class="form__group">
+                            <label class="form__label" for="formService">Какая услуга вас интересует? *</label>
+                            <select class="form__select" id="formService" required>
+                                <option value="">Выберите услугу...</option>
+                                <option value="gpt-prompts">GPT-промты (4 000₽)</option>
+                                <option value="images">Генерация изображений (4 000₽)</option>
+                                <option value="neuro-photo">Нейро-фотосессии (4 000₽)</option>
+                                <option value="neuro-video">Нейро-видео с 0 (4 000₽)</option>
+                                <option value="video-from-photo">Видео из фото (4 000₽)</option>
+                                <option value="premium">Премиум-пакет (18 000₽)</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn--gold btn--large btn--full">🚀 Отправить заявку</button>
+                        <p class="form__note">🔒 Ваши данные защищены. Елена свяжется с вами лично.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a href="#hero" class="logo"><span class="logo__text">PromptBox <span class="logo__by">by Elena</span></span></a>
+                    <p class="footer__desc">AI-инструменты для создания контента без съёмок и подрядчиков.</p>
+                    <div class="footer__socials">
+                        <a href="https://t.me/AI_Video_Elenas" target="_blank" rel="noopener" class="social-link" aria-label="Telegram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer__nav"><h4 class="footer__title">Разделы</h4><ul class="footer__links"><li><a href="#catalog">Каталог</a></li><li><a href="#how-it-works">Как работает</a></li><li><a href="#cases">Кейсы</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+                <div class="footer__nav"><h4 class="footer__title">Продукты</h4><ul class="footer__links"><li><a href="#catalog">GPT-промты</a></li><li><a href="#catalog">Нейро-видео</a></li><li><a href="#catalog">Нейро-фото</a></li><li><a href="#catalog">Премиум-пакет</a></li></ul></div>
+                <div class="footer__contact">
+                    <h4 class="footer__title">Контакты</h4>
+                    <p class="footer__contact-item"><a href="https://t.me/AI_Video_Elenas" target="_blank" rel="noopener">@AI_Video_Elenas</a></p>
+                    <p class="footer__contact-item"><a href="mailto:p58780256@gmail.com">p58780256@gmail.com</a></p>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 PromptBox by Elena. Все права защищены.</p>
+                <div class="footer__legal">
+                    <a onclick="openLegalModal('privacy')" tabindex="0" role="button">Политика конфиденциальности</a>
+                    <a onclick="openLegalModal('offer')" tabindex="0" role="button">Публичная оферта</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CHAT PAGE (BOT WITH BUTTONS ONLY) -->
+    <div class="chat-page" id="chatPage">
+        <div class="chat-page__header">
+            <button class="chat-page__back" onclick="closeChatPage()" aria-label="Закрыть чат">←</button>
+            <div class="chat-page__avatar">
+                <img src="Elena.avatar.jpg" alt="Елена" onerror="this.style.display='none'; this.parentElement.textContent='👩‍💻';">
+            </div>
+            <div class="chat-page__info">
+                <div class="chat-page__name">Елена | PromptBox</div>
+                <div class="chat-page__status" id="chatStatus">онлайн</div>
+            </div>
+        </div>
+        <div class="chat-page__messages" id="chatMessages"></div>
+        <div class="chat-page__buttons" id="chatButtons"></div>
+    </div>
+
+    <!-- SUCCESS MODAL -->
+    <div class="modal" id="successModal" aria-hidden="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content modal__content--success">
+            <button class="modal__close" data-close-modal aria-label="Закрыть">×</button>
+            <div class="success-icon"></div>
+            <h3 class="success-title">Заявка отправлена!</h3>
+            <p class="success-text">Спасибо! Елена свяжется с вами в самое ближайшее время.</p>
+            <div class="success-subscribe">
+                <p>📢 Подпишитесь на канал эксперта, пока ожидаете ответа.<br>Ещё больше контента и эмоций вместе с PromptBox by Elena</p>
+                <a href="https://t.me/ai_masterss" target="_blank" class="btn btn--primary btn--full">Подписаться на канал</a>
+            </div>
+            <button class="btn btn--outline" data-close-modal>Закрыть</button>
+        </div>
+    </div>
+
+    <!-- LEGAL MODALS -->
+    <div class="modal" id="privacyModal" aria-hidden="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content modal__content--large">
+            <button class="modal__close" data-close-modal aria-label="Закрыть">×</button>
+            <div class="legal-content">
+                <div class="legal-header"><h2>Политика конфиденциальности</h2><p>Последнее обновление: январь 2025 г.</p></div>
+                <h3>1. Общие положения</h3>
+                <p>Настоящая Политика конфиденциальности действует в отношении всей информации, которую сайт <strong>PromptBox by Elena</strong> может получить о Пользователе. Использование Сайта означает безоговорочное согласие Пользователя с настоящей Политикой.</p>
+                <h3>2. Персональные данные</h3>
+                <p>Сайт может обрабатывать: имя, Telegram-username, интересующий продукт, технические данные (IP-адрес, тип браузера, cookie).</p>
+                <h3>3. Цели обработки</h3>
+                <p>Обработка заявок, связь с Пользователем, направление информационных материалов.</p>
+                <h3>4. Защита данных</h3>
+                <p>Сайт принимает необходимые меры для защиты персональных данных. Данные не передаются третьим лицам.</p>
+                <h3>5. Контакты</h3>
+                <p>Telegram: <a href="https://t.me/AI_Video_Elenas" target="_blank">@AI_Video_Elenas</a> | Email: p58780256@gmail.com</p>
+            </div>
+        </div>
+    </div>
+    <div class="modal" id="offerModal" aria-hidden="true">
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__content modal__content--large">
+            <button class="modal__close" data-close-modal aria-label="Закрыть">×</button>
+            <div class="legal-content">
+                <div class="legal-header"><h2>Публичная оферта</h2><p>на оказание услуг по предоставлению доступа к цифровым продуктам</p></div>
+                <h3>1. Предмет Договора</h3>
+                <p>Исполнитель обязуется предоставить Заказчику доступ к цифровым продуктам (промт-пакетам). Стоимость: от 4 000₽ до 18 000₽.</p>
+                <h3>2. Порядок оплаты</h3>
+                <p>Оплата производится в рублях РФ. Доступ предоставляется после поступления оплаты.</p>
+                <h3>3. Возврат</h3>
+                <p>Для цифровых товаров возврат не осуществляется после предоставления доступа.</p>
+                <h3>4. Контакты</h3>
+                <p>Исполнитель: Елена | Telegram: <a href="https://t.me/AI_Video_Elenas" target="_blank">@AI_Video_Elenas</a> | Email: p58780256@gmail.com</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* ============================================
+           PROMPTBOX BY ELENA - NAVIGATION FIX + BOT
+           ============================================ */
+
+        // ===== CONFIG =====
+        const CONFIG = {
+            BOT_TOKEN_APPLICATIONS: '8710447260:AAGuEuZMP_e2sSaXmFxPVqrK6q_MM509Ruc',
+            CHAT_ID_ELENA: '7565472662',
+            CHANNEL_URL: 'https://t.me/ai_masterss'
+        };
+
+        // ===== KNOWLEDGE BASE =====
+        const KNOWLEDGE_BASE = {
+            'что такое промты': 'Промты — это готовые текстовые инструкции для нейросетей. Вы копируете промт из пакета, вставляете в нейросеть — и получаете готовый контент. Просто и эффективно!',
+            'как использовать': '1) Выберите промт из пакета 2) Скопируйте 3) Вставьте в нейросеть 4) Подставьте свои данные. Видео-инструкция в комплекте!',
+            'какие нейросети': 'GPT-промты → ChatGPT/Claude. Изображения → Midjourney/DALL-E. Видео → Runway/Pika/Luma. В пакете «Все 5» — подборка бесплатных нейросетей.',
+            'сколько времени': '15-30 минут на одно видео вместо 3-7 дней!',
+            'есть ли гарантии': 'Промты протестированы. Поддержка 7 дней для Премиум. Если что-то не понятно — Елена поможет.',
+            'как оплатить': 'Через Елену в Telegram. Перевод на карту, СБП или Telegram Stars.',
+            'нужны ли навыки': 'Нет. Если умеете копировать и вставлять — справитесь!',
+            'для маркетплейсов': 'Идеально! +31% CTR карточек, экономия до 35 000₽ на съёмках. Пакеты «Видео из фото» и «Нейро-видео».',
+            'для экспертов': 'Создавайте контент без камеры! Пакеты «GPT-промты» для текстов и «Нейро-фотосессии» для аватарок.',
+            'премиум': 'Все 5 пакетов (250+ промтов) + бонусы за 18 000₽ вместо 24 000₽. Экономия 6 000₽!',
+            'как быстро': 'Мгновенно после оплаты! Ссылка в Telegram или на email.',
+            'поддержка': 'Елена лично отвечает на вопросы. 7 дней закрытого чата для Премиум.',
+            'скидка': 'Сейчас скидка 25% на Премиум: 18 000₽ вместо 24 000₽! Для первых 20 покупателей.',
+            'цена': 'Отдельные пакеты — 4 000₽. Премиум (все 5) — 18 000₽ (вместо 24 000₽).',
+            'здравствуйте': 'Добрый день! 🌟 Рада видеть вас! Помогу подобрать идеальный пакет промтов. С чего начнём?',
+            'привет': 'Привет! 👋 Готова помочь с выбором промт-пакета. Хотите получить 3 бесплатных промта?',
+            'спасибо': 'Пожалуйста!  Обращайтесь, если будут вопросы!'
+        };
+
+        // ===== FUNNEL STAGES =====
+        const FUNNEL = {
+            welcome: {
+                message: '👋 Добро пожаловать в <b>PromptBox by Elena</b>!\n\nЯ помогу вам создать потрясающий AI-контент без съёмок и подрядчиков.\n\nС чего начнём?',
+                buttons: [
+                    { text: '🎁 Получить 3 бесплатных промта', action: 'give_3_prompts' },
+                    { text: '💰 Узнать о пакетах', action: 'show_packages' },
+                    { text: '❓ Частые вопросы', action: 'show_faq' }
+                ]
+            },
+            prompts_given: {
+                message: '🎉 Вот ваши 3 бесплатных промта! Попробуйте их прямо сейчас:\n\n<b>1. Маркетплейсы:</b>\n"Create a smooth 360° product rotation from a still image. Add soft studio lighting with rim light. Camera orbits slowly showing all details. Duration: 5 seconds."\n\n<b>2. Экспертный контент:</b>\n"Generate a calm animated background with soft light rays moving slowly through abstract geometric shapes. Golden hour atmosphere. Duration: 10 seconds."\n\n<b>3. Вирусный хук:</b>\n"Ultra-fast visual hook: color explosion effect with dynamic particles swirling from center to edges. High contrast neon colors on dark background. Duration: 3 seconds."\n\n💡 Скопируйте любой промт → вставьте в PixVerse/Runway → получите результат!\n\nХотите получить полный пакет промтов для ваших задач?',
+                buttons: [
+                    { text: '📦 Узнать о пакетах', action: 'show_packages' },
+                    { text: '💰 Сразу к заказу', action: 'collect_name' }
+                ]
+            },
+            packages: {
+                message: ' Вот наши пакеты промтов:\n\n🤖 <b>GPT-промты</b> — 4 000₽\n50 промтов для ChatGPT/Claude\n\n🖼️ <b>Генерация изображений</b> — 4 000₽\nПромты для Midjourney/DALL-E\n\n📸 <b>Нейро-фотосессии</b> — 4 000₽\nПортреты без фотографа\n\n🎬 <b>Нейро-видео с 0</b> — 4 000₽\nВидео через Runway/Pika/Luma\n\n🔄 <b>Видео из фото</b> — 4 000₽\n«Оживление» фото товара\n\n👑 <b>ПРЕМИУМ</b> — 18 000₽ (вместо 24 000₽)\nВсе 5 пакетов + бонусы!\n\nКакой пакет вас заинтересовал?',
+                buttons: [
+                    { text: '👑 Премиум (все 5 + бонусы)', action: 'select_premium' },
+                    { text: '🤖 GPT-промты', action: 'select_gpt' },
+                    { text: '🎬 Нейро-видео', action: 'select_video' },
+                    { text: '🖼️ Изображения', action: 'select_images' },
+                    { text: '📸 Нейро-фотосессии', action: 'select_photo' },
+                    { text: '🔄 Видео из фото', action: 'select_from_photo' },
+                    { text: '🤔 Нужна помощь с выбором', action: 'need_help' }
+                ]
+            },
+            faq: {
+                message: '📋 <b>Частые вопросы:</b>\n\n• Промты работают в популярных нейросетях\n• Нужны только навыки копирования\n• Окупаются после первого видео\n• Поддержка Елены после покупки\n\nЧто хотите узнать подробнее?',
+                buttons: [
+                    { text: ' Как оплатить?', action: 'faq_payment' },
+                    { text: '💡 Нужны ли навыки?', action: 'faq_skills' },
+                    { text: '⚡ Как быстро получу?', action: 'faq_delivery' },
+                    { text: '🤝 Есть ли поддержка?', action: 'faq_support' },
+                    { text: '← Назад к пакетам', action: 'show_packages' }
+                ]
+            },
+            collect_name: {
+                message: '📋 Отличный выбор!\n\nЧтобы Елена подготовила для вас персональные рекомендации, нажмите кнопку ниже:',
+                buttons: [
+                    { text: '📝 Заполнить форму на сайте', action: 'scroll_to_form' }
+                ]
+            },
+            complete: {
+                message: '✅ <b>Заявка сформирована!</b>\n\nЕлена свяжется с вами в Telegram в ближайшее время для уточнения деталей и оформления заказа.\n\n📢 Пока ожидаете — подпишитесь на канал: больше контента и эмоций вместе с PromptBox by Elena!',
+                buttons: [
+                    { text: ' Подписаться на канал', action: 'subscribe' },
+                    { text: '🔙 Вернуться в начало', action: 'restart' }
+                ]
+            }
+        };
+
+        // ===== STATE =====
+        let chatState = {
+            currentStage: 'welcome',
+            selectedPackage: '',
+            userName: '',
+            userContact: ''
+        };
+
+        // ===== DOM =====
+        const chatPage = document.getElementById('chatPage');
+        const chatMessages = document.getElementById('chatMessages');
+        const chatButtons = document.getElementById('chatButtons');
+        const chatStatus = document.getElementById('chatStatus');
+
+        // ===== SMOOTH SCROLL NAVIGATION (FIX) =====
+        function initSmoothScroll() {
+            const header = document.getElementById('header');
+            const headerHeight = header ? header.offsetHeight : 72;
+
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    const href = this.getAttribute('href');
+                    if (href === '#') return;
+                    e.preventDefault();
+
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const targetPosition = target.getBoundingClientRect().top + window.pageYOffset - headerHeight;
+                        window.scrollTo({
+                            top: targetPosition,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        // ===== ACTIVE NAV HIGHLIGHT =====
+        function initActiveNavHighlight() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav__link');
+            const header = document.getElementById('header');
+            const headerHeight = header ? header.offsetHeight : 72;
+
+            function updateActive() {
+                const scrollPos = window.pageYOffset + headerHeight + 50;
+                sections.forEach(section => {
+                    const top = section.offsetTop;
+                    const height = section.offsetHeight;
+                    const id = section.getAttribute('id');
+                    if (scrollPos >= top && scrollPos < top + height) {
+                        navLinks.forEach(link => {
+                            link.classList.remove('active');
+                            if (link.getAttribute('href') === '#' + id) {
+                                link.classList.add('active');
+                            }
+                        });
+                    }
+                });
+            }
+            window.addEventListener('scroll', updateActive);
+            updateActive();
+        }
+
+        // ===== BOT FUNCTIONS =====
+        function openChatPage() {
+            chatPage.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            chatMessages.innerHTML = '';
+            chatState = { currentStage: 'welcome', selectedPackage: '', userName: '', userContact: '' };
+            renderStage(chatState.currentStage);
+        }
+
+        function closeChatPage() {
+            chatPage.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function renderStage(stageId) {
+            const stage = FUNNEL[stageId];
+            if (!stage) return;
+
+            chatState.currentStage = stageId;
+            showTyping(() => {
+                appendBotMessage(stage.message);
+                if (stage.buttons && stage.buttons.length > 0) {
+                    renderButtons(stage.buttons);
+                } else {
+                    clearButtons();
+                }
+            });
+        }
+
+        function renderButtons(buttons) {
+            clearButtons();
+            buttons.forEach(btn => {
+                const el = document.createElement('button');
+                el.className = 'chat-btn';
+                el.textContent = btn.text;
+                el.onclick = () => handleButtonAction(btn.action, btn.text);
+                chatButtons.appendChild(el);
+            });
+        }
+
+        function clearButtons() {
+            chatButtons.innerHTML = '';
+        }
+
+        function showTyping(callback, delay = 1200) {
+            chatStatus.textContent = 'печатает...';
+            const typing = document.createElement('div');
+            typing.className = 'chat-typing';
+            typing.id = 'typingIndicator';
+            typing.innerHTML = '<span></span><span></span><span></span>';
+            chatMessages.appendChild(typing);
+            scrollChat();
+            
+            setTimeout(() => {
+                const el = document.getElementById('typingIndicator');
+                if (el) el.remove();
+                chatStatus.textContent = 'онлайн';
+                if (callback) callback();
+            }, delay);
+        }
+
+        function appendBotMessage(text) {
+            const div = document.createElement('div');
+            div.className = 'chat-message chat-message--bot';
+            div.innerHTML = text.replace(/\n/g, '<br>') + '<span class="chat-message__time">' + getTime() + '</span>';
+            chatMessages.appendChild(div);
+            scrollChat();
+        }
+
+        function appendUserMessage(text) {
+            const div = document.createElement('div');
+            div.className = 'chat-message chat-message--user';
+            div.textContent = text;
+            chatMessages.appendChild(div);
+            scrollChat();
+        }
+
+        function appendSystemMessage(text) {
+            const div = document.createElement('div');
+            div.className = 'chat-message chat-message--system';
+            div.textContent = text;
+            chatMessages.appendChild(div);
+            scrollChat();
+        }
+
+        function scrollChat() {
+            setTimeout(() => { chatMessages.scrollTop = chatMessages.scrollHeight; }, 50);
+        }
+
+        function getTime() {
+            return new Date().toLocaleTimeString('ru-RU', { hour: '2-digit', minute: '2-digit' });
+        }
+
+        // ===== ACTION HANDLERS =====
+        function handleButtonAction(action, text) {
+            appendUserMessage(text);
+            clearButtons();
+            
+            switch (action) {
+                case 'give_3_prompts':
+                    appendSystemMessage(' Вот ваши 3 бесплатных промта!');
+                    setTimeout(() => renderStage('prompts_given'), 1500);
+                    break;
+                case 'show_packages':
+                    renderStage('packages');
+                    break;
+                case 'show_faq':
+                    renderStage('faq');
+                    break;
+                case 'faq_payment':
+                    showTyping(() => {
+                        appendBotMessage('💳 Оплата производится через Елену в Telegram. Перевод на карту, СБП или Telegram Stars. Елена свяжется с вами после заявки.');
+                        setTimeout(() => renderStage('faq'), 2000);
+                    });
+                    break;
+                case 'faq_skills':
+                    showTyping(() => {
+                        appendBotMessage('💡 Нет, не нужны! Если умеете копировать и вставлять текст — вы справитесь. Видео-инструкция в комплекте.');
+                        setTimeout(() => renderStage('faq'), 2000);
+                    });
+                    break;
+                case 'faq_delivery':
+                    showTyping(() => {
+                        appendBotMessage('⚡ Мгновенно после оплаты! Ссылка на материалы придёт в Telegram или на email.');
+                        setTimeout(() => renderStage('faq'), 2000);
+                    });
+                    break;
+                case 'faq_support':
+                    showTyping(() => {
+                        appendBotMessage(' Да! Елена лично отвечает на вопросы. Для Премиум — 7 дней закрытого чата поддержки.');
+                        setTimeout(() => renderStage('faq'), 2000);
+                    });
+                    break;
+                case 'select_premium':
+                    chatState.selectedPackage = 'Премиум (18 000₽)';
+                    setTimeout(() => renderStage('collect_name'), 800);
+                    break;
+                case 'select_gpt':
+                    chatState.selectedPackage = 'GPT-промты (4 000₽)';
+                    setTimeout(() => renderStage('collect_name'), 800);
+                    break;
+                case 'select_video':
+                    chatState.selectedPackage = 'Нейро-видео с 0 (4 000₽)';
+                    setTimeout(() => renderStage('collect_name'), 800);
+                    break;
+                case 'select_images':
+                    chatState.selectedPackage = 'Генерация изображений (4 000₽)';
+                    setTimeout(() => renderStage('collect_name'), 800);
+                    break;
+                case 'select_photo':
+                    chatState.selectedPackage = 'Нейро-фотосессии (4 000₽)';
+                    setTimeout(() => renderStage('collect_name'), 800);
+                    break;
+                case 'select_from_photo':
+                    chatState.selectedPackage = 'Видео из фото (4 000₽)';
+                    setTimeout(() => renderStage('collect_name'), 800);
+                    break;
+                case 'need_help':
+                    showTyping(() => {
+                        appendBotMessage('🤔 Расскажите, для чего вам промты? Я подберу лучший вариант.');
+                        appendSystemMessage('Выберите вариант ниже');
+                        setTimeout(() => {
+                            renderButtons([
+                                { text: 'Для маркетплейсов', action: 'purpose_marketplace' },
+                                { text: 'Для блога', action: 'purpose_blog' },
+                                { text: 'Для клиентов', action: 'purpose_specialist' }
+                            ]);
+                        }, 1000);
+                    });
+                    break;
+                case 'purpose_marketplace':
+                    chatState.selectedPackage = 'Для маркетплейсов';
+                    appendSystemMessage('✨ Отлично! Рекомендую «Видео из фото» или «Нейро-видео»');
+                    setTimeout(() => renderStage('packages'), 1500);
+                    break;
+                case 'purpose_blog':
+                    chatState.selectedPackage = 'Для блога';
+                    appendSystemMessage('✨ Для блога идеально «GPT-промты» и «Нейро-фотосессии»');
+                    setTimeout(() => renderStage('packages'), 1500);
+                    break;
+                case 'purpose_specialist':
+                    chatState.selectedPackage = 'Для клиентов';
+                    appendSystemMessage('✨ Для работы с клиентами — «Нейро-видео с 0» и «Генерация изображений»');
+                    setTimeout(() => renderStage('packages'), 1500);
+                    break;
+                case 'scroll_to_form':
+                    closeChatPage();
+                    setTimeout(() => {
+                        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+                    }, 300);
+                    break;
+                case 'subscribe':
+                    window.open(CONFIG.CHANNEL_URL, '_blank');
+                    break;
+                case 'restart':
+                    chatState = { currentStage: 'welcome', selectedPackage: '', userName: '', userContact: '' };
+                    renderStage('welcome');
+                    break;
+                default:
+                    const kbMatch = findKnowledgeMatch(text);
+                    if (kbMatch) {
+                        showTyping(() => {
+                            appendBotMessage(kbMatch);
+                            setTimeout(() => renderStage(chatState.currentStage), 2000);
+                        });
+                    }
+                    break;
+            }
+        }
+
+        function findKnowledgeMatch(text) {
+            const lower = text.toLowerCase();
+            for (const [key, value] of Object.entries(KNOWLEDGE_BASE)) {
+                if (lower.includes(key)) return value;
+            }
+            return '🤔 Интересный вопрос! Елена с радостью ответит — напишите ей в Telegram: <a href="https://t.me/AI_Video_Elenas" target="_blank">@AI_Video_Elenas</a>';
+        }
+
+        // ===== TELEGRAM INTEGRATION =====
+        async function sendToTelegram(botToken, chatId, text) {
+            try {
+                await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ chat_id: chatId, text, parse_mode: 'HTML', disable_web_page_preview: true })
+                });
+            } catch (e) { console.error('TG Error:', e); }
+        }
+
+        // ===== FORM SUBMISSION =====
+        document.getElementById('applicationForm')?.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const name = document.getElementById('formName').value.trim();
+            const telegram = document.getElementById('formTelegram').value.trim();
+            const service = document.getElementById('formService').value;
+            
+            if (!name || !telegram || !service) {
+                showAlert('Заполните все поля', 'error');
+                return;
+            }
+            
+            const btn = e.target.querySelector('button[type="submit"]');
+            btn.textContent = 'Отправка...';
+            btn.disabled = true;
+            
+            const msg = `🔑 <b>НОВАЯ ЗАЯВКА (форма)</b>\n\n👤 <b>Имя:</b> ${name}\n📬 <b>Telegram:</b> ${telegram}\n📦 <b>Услуга:</b> ${service}\n📅 <b>Дата:</b> ${new Date().toLocaleString('ru-RU')}`;
+            
+            try {
+                await sendToTelegram(CONFIG.BOT_TOKEN_APPLICATIONS, CONFIG.CHAT_ID_ELENA, msg);
+                openModal(document.getElementById('successModal'));
+                e.target.reset();
+            } catch (err) {
+                showAlert('Ошибка отправки. Напишите @AI_Video_Elenas', 'error');
+            } finally {
+                btn.textContent = '🚀 Отправить заявку';
+                btn.disabled = false;
+            }
+        });
+
+        // ===== MODALS =====
+        function openModal(el) {
+            if (el) { el.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; }
+        }
+        function closeModal(el) {
+            if (el) { el.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; }
+        }
+        function closeAllModals() { document.querySelectorAll('.modal').forEach(closeModal); }
+        window.openLegalModal = function(type) {
+            closeAllModals();
+            if (type === 'privacy') openModal(document.getElementById('privacyModal'));
+            if (type === 'offer') openModal(document.getElementById('offerModal'));
+        };
+
+        function showAlert(msg, type) {
+            const el = document.createElement('div');
+            el.className = `site-alert site-alert--${type}`;
+            el.textContent = msg;
+            document.body.appendChild(el);
+            setTimeout(() => { el.style.opacity = '0'; el.style.transform = 'translateX(100px)'; el.style.transition = 'all 0.3s'; setTimeout(() => el.remove(), 300); }, 3000);
+        }
+
+        // ===== INIT =====
+        document.addEventListener('DOMContentLoaded', function() {
+            // ✅ FIX: Smooth scroll navigation
+            initSmoothScroll();
+            
+            // ✅ FIX: Active nav highlight
+            initActiveNavHighlight();
+
+            // Mobile menu
+            const burger = document.getElementById('burger');
+            const nav = document.getElementById('nav');
+            if (burger && nav) {
+                burger.addEventListener('click', () => {
+                    nav.classList.toggle('active');
+                    const spans = burger.querySelectorAll('span');
+                    if (nav.classList.contains('active')) {
+                        spans[0].style.transform = 'rotate(45deg) translate(5px, 5px)';
+                        spans[1].style.opacity = '0';
+                        spans[2].style.transform = 'rotate(-45deg) translate(7px, -6px)';
+                    } else {
+                        spans[0].style.transform = 'none'; spans[1].style.opacity = '1'; spans[2].style.transform = 'none';
+                    }
+                });
+                nav.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        nav.classList.remove('active');
+                        const spans = burger.querySelectorAll('span');
+                        spans[0].style.transform = 'none'; spans[1].style.opacity = '1'; spans[2].style.transform = 'none';
+                    });
+                });
+                document.addEventListener('click', e => {
+                    if (!nav.contains(e.target) && !burger.contains(e.target)) {
+                        nav.classList.remove('active');
+                        const spans = burger.querySelectorAll('span');
+                        spans[0].style.transform = 'none'; spans[1].style.opacity = '1'; spans[2].style.transform = 'none';
+                    }
+                });
+            }
+
+            // Modal close
+            document.querySelectorAll('[data-close-modal]').forEach(el => {
+                el.addEventListener('click', () => {
+                    const modal = el.closest('.modal');
+                    if (modal) closeModal(modal); else closeAllModals();
+                });
+            });
+            document.addEventListener('keydown', e => { if (e.key === 'Escape') closeAllModals(); });
+
+            // FAQ
+            document.querySelectorAll('.faq-item__header').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const item = this.closest('.faq-item');
+                    const exp = item.getAttribute('aria-expanded') === 'true';
+                    document.querySelectorAll('.faq-item').forEach(i => i.setAttribute('aria-expanded', 'false'));
+                    item.setAttribute('aria-expanded', !exp);
+                });
+            });
+
+            // Timer
+            const timerEl = document.getElementById('premiumTimer');
+            if (timerEl) {
+                const savedEnd = localStorage.getItem('promptbox_timer_end');
+                const endTime = (savedEnd && parseInt(savedEnd) > Date.now()) ? parseInt(savedEnd) : (Date.now() + 48 * 60 * 60 * 1000);
+                localStorage.setItem('promptbox_timer_end', endTime);
+                setInterval(() => {
+                    const d = endTime - Date.now();
+                    if (d < 0) { timerEl.innerHTML = '<div style="color:var(--gold);font-weight:700;">Акция завершена!</div>'; return; }
+                    document.getElementById('hours').textContent = String(Math.floor(d / 3600000)).padStart(2, '0');
+                    document.getElementById('minutes').textContent = String(Math.floor((d % 3600000) / 60000)).padStart(2, '0');
+                    document.getElementById('seconds').textContent = String(Math.floor((d % 60000) / 1000)).padStart(2, '0');
+                }, 1000);
+            }
+
+            // Scroll animations
+            if ('IntersectionObserver' in window) {
+                const obs = new IntersectionObserver(entries => {
+                    entries.forEach(e => {
+                        if (e.isIntersecting) { e.target.style.opacity = '1'; e.target.style.transform = 'translateY(0)'; obs.unobserve(e.target); }
+                    });
+                }, { threshold: 0.1 });
+                document.querySelectorAll('.product-card,.case-card,.step,.comparison__card,.faq-item,.prompt-example-card').forEach(el => {
+                    el.style.opacity = '0'; el.style.transform = 'translateY(30px)'; el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                    obs.observe(el);
+                });
+            }
+
+            // Prompt examples
+            const grid = document.getElementById('promptExamplesGrid');
+            if (grid) {
+                const examples = [
+                    { cat: 'Видео из фото', title: 'Оживление товара для WB', desc: 'Промт для анимации фото', prompt: '"Create a smooth 360° product rotation from a still image. Soft studio lighting. 5 seconds."' },
+                    { cat: 'Нейро-видео', title: 'Рекламный ролик', desc: 'Видео без съёмок', prompt: '"15-second promo video for a brand. Modern, dynamic, upbeat music."' },
+                    { cat: 'GPT-промты', title: 'Сценарий для Reels', desc: 'Готовый сценарий', prompt: '"Write a 30-second Reels script about [topic]. Hook in 3 seconds."' },
+                    { cat: 'Изображения', title: 'Продуктовое фото', desc: 'Промт для Midjourney', prompt: '"Professional product photography, white marble surface, soft natural lighting, 8K."' }
+                ];
+                grid.innerHTML = examples.map(ex => `
+                    <div class="prompt-example-card">
+                        <span class="prompt-example-card__category">${ex.cat}</span>
+                        <div class="prompt-example-card__preview" style="background:linear-gradient(135deg,#0F766E,#D4AF37);display:flex;align-items:center;justify-content:center;color:white;font-size:48px;">✨</div>
+                        <h4 class="prompt-example-card__title">${ex.title}</h4>
+                        <p class="prompt-example-card__desc">${ex.desc}</p>
+                        <div class="prompt-example-card__prompt-text">${ex.prompt}</div>
+                    </div>
+                `).join('');
+            }
+
+            console.log('✅ PromptBox by Elena loaded!');
+        });
+    </script>
+</body>
+</html>
+
